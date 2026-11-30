@@ -7,10 +7,17 @@ interface HeroSectionProps {
 
 import Marginalia from "./Marginalia";
 
+
+
+interface HeroSectionProps {
+    isDarkMode: boolean
+}
+
 export default function HeroSection({ isDarkMode }: HeroSectionProps) {
 
 
     return (
+
         <section>
 
             <div className="controlled-section space-y-16">
