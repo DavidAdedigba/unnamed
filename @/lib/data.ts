@@ -147,7 +147,24 @@ export const mobileProjects = [
             },
         ],
         tools: [ "TypeScript", "ReactNative", "NativeWind", "ReAnimated", "Expo" ],
-        experience: "What an expereince i've had lmao"
+        experience: "What an expereince i've had lmao",
+        designers: [
+            {
+                name: "Adeyera Emmanuel",
+                link: "",
+            }
+        ],
+        developers: [
+            {
+                name: "Óluwadémiladé",
+                link: "/",
+            },
+            {
+                name: "Akpu John",
+                link: "",
+            }
+        ]
+
     },
     {
         id: 1,
@@ -186,7 +203,23 @@ export const mobileProjects = [
             },
         ],
         tools: [ "", ],
-        experience: "What an expereince i've had lmao"
+        experience: "What an expereince i've had lmao",
+        designers: [
+            {
+                name: "",
+                link: "",
+            }
+        ],
+        developers: [
+            {
+                name: "Óluwadémiladé",
+                link: "/",
+            },
+            {
+                name: "Akpu John",
+                link: "",
+            }
+        ]
     },
     {
         id: 2,
@@ -230,7 +263,23 @@ export const mobileProjects = [
         //     }
         // ],
         tools: [ "", ],
-        experience: "What an expereince i've had lmao"
+        experience: "What an expereince i've had lmao",
+        designers: [
+            {
+                name: "",
+                link: "",
+            }
+        ],
+        developers: [
+            {
+                name: "Óluwadémiladé",
+                link: "/",
+            },
+            {
+                name: "Akpu John",
+                link: "",
+            }
+        ]
     },
     {
         id: 3,
@@ -268,7 +317,23 @@ export const mobileProjects = [
             },
         ],
         tools: [ "", ],
-        experience: "What an expereince i've had lmao"
+        experience: "What an expereince i've had lmao",
+        designers: [
+            {
+                name: "",
+                link: "",
+            }
+        ],
+        developers: [
+            {
+                name: "Óluwadémiladé",
+                link: "/",
+            },
+            {
+                name: "Akpu John",
+                link: "",
+            }
+        ]
     },
 ]
 

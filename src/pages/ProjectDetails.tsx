@@ -127,6 +127,33 @@ export default function ProjectDetailsPage() {
                 </div>
 
             </article>
+
+            <section className="controlled-section-no-pad">
+                    
+                    <article className="w-full md:w-fit md:mx-auto flex flex-col md:grid md:grid-cols-[auto_1fr] items-start gap-y-10 md:gap-x-10">
+                        <p>Credits</p>
+                        <div className="flex flex-col md:grid md:grid-cols-[auto_1fr] gap-4 lg:gap-6">
+                            
+                            <div className="">
+                                <p className="">Design</p>
+                                <div className="flex gap-1">
+                                     {project.designers.map((d) => (
+                                        <p key={d.name} className="black-span">{d.name},</p>
+                                    ))}
+                                </div>
+                            </div>
+
+                            <div className="">
+                                <p className="">Developer(s)</p>
+                                <div className="flex gap-1">
+                                     {project.developers.map((d) => (
+                                        <p key={d.name} className="black-span">{d.name},</p>
+                                    ))}
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+            </section>
             
         </main>
     )
