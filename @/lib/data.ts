@@ -123,22 +123,27 @@ export const mobileProjects = [
             {
                 id: 0,
                 imgSrc: "",
+                title: "Onboarding",
             },
             {
                 id: 1,
                 imgSrc: "",
+                title: "Payout",
             },
             {
                 id: 2,
                 imgSrc: "",
+                title: "Convert NGN",
             },
             {
                 id: 3,
                 imgSrc: "",
+                title: "QR code scan",
             },
             {
                 id: 4,
                 imgSrc: "",
+                title: "Dashboards",
             },
         ],
         tools: [ "TypeScript", "ReactNative", "NativeWind", "ReAnimated", "Expo" ],
@@ -157,22 +162,27 @@ export const mobileProjects = [
             {
                 id: 0,
                 imgSrc: "",
+                title: "",
             },
             {
                 id: 1,
                 imgSrc: "",
+                title: "",
             },
             {
                 id: 2,
                 imgSrc: "",
+                title: "",
             },
             {
                 id: 3,
                 imgSrc: "",
+                title: "",
             },
             {
                 id: 4,
                 imgSrc: "",
+                title: "",
             },
         ],
         tools: [ "", ],
@@ -190,22 +200,27 @@ export const mobileProjects = [
             {
                 id: 0,
                 imgSrc: "",
+                title: "",
             },
             {
                 id: 1,
                 imgSrc: "",
+                title: "",
             },
             {
                 id: 2,
                 imgSrc: "",
+                title: "",
             },
             {
                 id: 3,
                 imgSrc: "",
+                title: "",
             },
             {
                 id: 4,
                 imgSrc: "",
+                title: "",
             },
         ],
         // tools: [
@@ -229,22 +244,27 @@ export const mobileProjects = [
             {
                 id: 0,
                 imgSrc: "",
+                title: "",
             },
             {
                 id: 1,
                 imgSrc: "",
+                title: "",
             },
             {
                 id: 2,
                 imgSrc: "",
+                title: "",
             },
             {
                 id: 3,
                 imgSrc: "",
+                title: "",
             },
             {
                 id: 4,
                 imgSrc: "",
+                title: "",
             },
         ],
         tools: [ "", ],
