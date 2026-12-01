@@ -112,8 +112,12 @@ export const webProjects = [
 export const mobileProjects = [
     {
         id: 0,
-        title: "15 Minutes Away",
-        slug: "15min-away",
+        client: "Zenfipay",
+        title: "Stablecoin payment for all",
+        name: "Zenfipay",
+        slug: "zenfipay",
+        role: "Frontend engineer",
+        year: 2026,
         description: "Click anywhere and see which amenities (pahramcy, grocery store, park, playground, transit, hospital etc) are withing a 15 minute walk.",
         carouselImages: [
             {
@@ -137,18 +141,17 @@ export const mobileProjects = [
                 imgSrc: "",
             },
         ],
-        tools: [
-            {
-                title: "React Native",
-                imgSrc: "",
-            }
-        ],
+        tools: [ "TypeScript", "ReactNative", "NativeWind", "ReAnimated", "Expo" ],
         experience: "What an expereince i've had lmao"
     },
     {
         id: 1,
-        title: "Cook It",
+        client: "",
+        title: "Cook starts, with just a picture",
+        name: "Cook It",
         slug: "cook-it",
+        role: "frontend engineer",
+        year: 2026,
         description: "Take a picture of a bunch of food items, you have in your house, the app detects them and matches the algorithm with a meal that matches those exact ingredients, and also gives you the recipe to make said meal.",
         carouselImages: [
             {
@@ -172,18 +175,16 @@ export const mobileProjects = [
                 imgSrc: "",
             },
         ],
-        tools: [
-            {
-                title: "React Native",
-                imgSrc: "",
-            }
-        ],
+        tools: [ "", ],
         experience: "What an expereince i've had lmao"
     },
     {
         id: 2,
-        title: "Sky map",
+        title: "Find the constellation. Easy.",
+        name: "Sky map",
         slug: "sky-map",
+        role: "",
+        year: 2026,
         description: "Bundle a static star catalog JSON and use the compass and accelerometer to show which constellation you're pointing at with your phone.",
         carouselImages: [
             {
@@ -207,18 +208,22 @@ export const mobileProjects = [
                 imgSrc: "",
             },
         ],
-        tools: [
-            {
-                title: "React Native",
-                imgSrc: "",
-            }
-        ],
+        // tools: [
+        //     {
+        //         title: "React Native",
+        //         imgSrc: "",
+        //     }
+        // ],
+        tools: [ "", ],
         experience: "What an expereince i've had lmao"
     },
     {
         id: 3,
-        title: "Gamer",
+        title: "All games. Accessible.",
+        name: "Gamer",
         slug: "gamer",
+        role: "",
+        year: 2026,
         description: "iMessage games, but for android?",
         carouselImages: [
             {
@@ -242,12 +247,7 @@ export const mobileProjects = [
                 imgSrc: "",
             },
         ],
-        tools: [
-            {
-                title: "React Native",
-                imgSrc: "",
-            }
-        ],
+        tools: [ "", ],
         experience: "What an expereince i've had lmao"
     },
 ]

@@ -90,19 +90,19 @@ export default function ProjectSection({ isDarkMode }: ProjectProps) {
                 )}
 
                 {filter === "MOBILE" && (
-                    <div className="w-full py-5 grid grid-cols-2 gap-x-0.5 gap-y-8 [&:has(>a:hover)>a:not(:hover)]:opacity-30">
+                    <div className="w-full py-5 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-2.5 gap-y-8 lg:[&:has(>a:hover)>a:not(:hover)]:opacity-30">
                         {mobileProjects?.map((p) => (
                             <Link 
                                 key={p.id}
                                 to={`/project/${p.slug}`}
-                                className=" w-full lg:w-5/6 space-y-4 opacity-100 transition-opacity duration-300"
+                                className="w-full g:w-5/6 space-y-2 opacity-100 transition-opacity duration-300"
                             >
 
-                                <div className="w-full min-h-[25vh] md:min-h-[35vh] lg:min-h-[50vh] bg-blue-950 rounded-sm" />
+                                <div className="w-full min-h-53.75 md:min-h-71.25 bg-blue-900 rounded-[3px]" />
 
-                                <div className="flex items-start justify-between px-2.5">
+                                <div className="flex items-start justify-between px-1.5">
 
-                                    <p className=" not-italic">{p.title}</p>
+                                    <p className="text-(--text-h)">{p.name}</p>
                                     <img
                                         src={isDarkMode ? "/icons/go-to-dark.svg" : "/icons/go-to.svg"}
                                         alt="go-to icon"

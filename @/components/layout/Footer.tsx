@@ -59,7 +59,7 @@ export default function Footer({ isDarkMode }: FooterProps ) {
                         {/* <span className=""> &copy; 2026. More about <Link to="" className="text-(--text-h) italic underline">Óluwadémiladé</Link></span> */}
                     </div>
 
-                    <span className=""> &copy; 2026. More about <Link to="" className="text-(--text-h) italic underline">Óluwadémiladé</Link></span>
+                    <span className=""> &copy; 2026. <Link to="" title="click me!" className="text-(--text-h) italic underline">Óluwadémiladé</Link></span>
                 </div>
 
                 

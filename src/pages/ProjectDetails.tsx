@@ -17,39 +17,45 @@ export default function ProjectDetailsPage() {
     return (
         <main className="">
             
-            <section>
-                <h3 className="lg:w-4/6">{project.title}.</h3>
-                <div className="bg-green-700 w-full min-h-127" />
-                <p className="">
-                    {project.description}
-                </p>
-            </section>
+            <section className="controlled-section-no-pad mx-auto">
 
+                {/* VIDEO */}
+                <div className="w-full h-112.5 bg-red-900 rounded-[3px]" />
 
-            <section>
+                {/* TEXT */}
+                <div className="controlled-section space-y-12">
 
-                <div className="">
-                    <h4>The Machinery</h4>
-                    <ul className="">
-                        {project.tools.map((t) => (
-                            <li key={t.title} className="">
-                                {t.title}
-                            </li>
-                        ))}
-                    </ul>
+                    <aside className="md:w-[387px] space-y-6">
+                        <p></p>
+                        <span className="black-span">{project.title}</span>
+
+                        <p></p>
+                        <p>{project.description}</p>
+                    </aside>
+
+                    <aside className="grid w-fit grid-cols-[auto_1fr] items-start gap-x-8 gap-y-2">
+
+                        <p>Client</p>
+                        <p className="black-span">{project.client}</p>
+
+                        <p>Role</p>
+                        <p className="black-span">{project.role}</p>
+
+                        <p>Stack</p>
+                        <div className="flex flex-wrap gap-2">
+                            {project.tools.map((tool) => (
+                                <p key={tool} className="black-span">
+                                    {tool}
+                                </p>
+                            ))}
+                        </div>
+
+                        <p>Year</p>
+                        <p className="black-span">{project.year}</p>
+                    </aside>
                 </div>
-
-                <div className="">
-                    <h4>Field Notes</h4>
-                    <p className=" font-normal">
-                        {project.experience}
-                    </p>
-                </div>
-
-                <p>
-                    Designed & Built <span className="text-black">by Yours truly.</span>
-                </p>
             </section>
+            
         </main>
     )
 }
