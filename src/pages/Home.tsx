@@ -5,14 +5,14 @@ import ProjectSection from "../../@/components/home/Projects"
 
 export default function Home() {
 
-    const [ isDarkMode,setIsDarkMode ] = useState<boolean>(() => {
+    const [ isDarkMode ] = useState<boolean>(() => {
         return localStorage.getItem("theme") === "dark"
     });
     
     return (
 
         <>
-            <HeroSection isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
+            <HeroSection />
             <ProjectSection isDarkMode={isDarkMode} />
         </>
     )

@@ -26,7 +26,7 @@ export default function FunctionAction({
                 aria-pressed={pressed}
                 className={cn(
                     "inline-block cursor-pointer rounded-md transition-transform duration-200",
-                    "hover:scale-105 active:scale-95",
+                    "hover:scale-105",
                     "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2",
                     className
                 )}

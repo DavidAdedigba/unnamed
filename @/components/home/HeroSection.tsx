@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "motion/react";
 import { Typewriter } from "react-simple-typewriter";
@@ -6,13 +7,15 @@ import { Typewriter } from "react-simple-typewriter";
 import Icon from "../../components/ui/Icon"
 import Marginalia from "./Marginalia";
 
-interface HeroSectionProps {
-    isDarkMode: boolean
-    setIsDarkMode: ( value:boolean ) => void
-}
+// interface HeroSectionProps {
+//     isDarkMode: boolean
+// }
 
-export default function HeroSection({ isDarkMode,setIsDarkMode }: HeroSectionProps) {
+export default function HeroSection() {
 
+    const [ isDarkMode,setIsDarkMode ] = useState<boolean>(() => {
+        return localStorage.getItem("theme") === "dark"
+    });
     return (
 
         <section>
