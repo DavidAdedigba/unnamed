@@ -1,20 +1,20 @@
 import { Link } from "react-router-dom";
+import { motion } from "motion/react";
+import { Typewriter } from "react-simple-typewriter";
+
+
 import Icon from "../../components/ui/Icon"
+import Marginalia from "./Marginalia";
 
 interface HeroSectionProps {
     isDarkMode: boolean
 }
-
-import Marginalia from "./Marginalia";
-
-
 
 interface HeroSectionProps {
     isDarkMode: boolean
 }
 
 export default function HeroSection({ isDarkMode }: HeroSectionProps) {
-
 
     return (
 
@@ -33,21 +33,39 @@ export default function HeroSection({ isDarkMode }: HeroSectionProps) {
                 </header>
 
                 <div className="flex flex-col gap-12 px-1">
-                    <p>
+                    <motion.p
+                        initial={{ opacity: 0, y: 15 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{
+                            duration: 1,
+                            ease: [0.22, 1, 0.36, 1],
+                        }}
+                    >
                         I&apos;m a <span className="black-span">front-end engineer with experience in building interfaces that solve real problems, and deliver intuitive user experiences.</span> Generally, I&apos;m the kind of person who enjoys figuring out how things work, whether that&apos;s a piece of software, a business process, large scale systems, music theory, or a skill I&apos;ve decided to learn.
-                    </p>
-                    <p>
+                    </motion.p>
+                    <motion.p
+                        initial={{ opacity: 0, y: 35 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{
+                            duration: 1,
+                            ease: [0.22, 1, 0.36, 1],
+                        }}
+                    >
                         Curiosity has shaped a lot of what I do. It&apos;s led me to a <span className="black-span">computer science degree,</span> and just constantly looking for better, or to reference Bill Gates, Lazier(I&apos;m kidding) ways to solve problems. I enjoy deep diving into interesting topics(or more specifically, topics I find interesting), and <span className="black-span">turning complex ideas into practical, and useful solutions.</span>
-                    </p>
+                    </motion.p>
 
                     {/* LINKS */}
-                    <div className="flex gap-12 items-center">
+                    <motion.div
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        transition={{
+                            duration: 2,
+                            ease: [0.22, 1, 0.36, 1],
+                        }}
+                        className="flex gap-12 items-center"
+                    >
                         <Link to="" className="flex justify-center items-center gap-1">
-                            <img 
-                                src={isDarkMode ? "/icons/github-dark.svg" : "/icons/github.svg"} 
-                                alt="Github icon" 
-                                className="size-4"
-                            />
+                            <Icon src="/icons/github.svg" />
                             <span>Github</span>
                         </Link>
                         <Link to='' className="flex justify-center items-center gap-1">
@@ -62,7 +80,7 @@ export default function HeroSection({ isDarkMode }: HeroSectionProps) {
                             <Icon src="/icons/resume.svg" />
                             <span>Resumé</span>
                         </Link>
-                    </div>
+                    </motion.div>
                 </div>
             </div>
 
