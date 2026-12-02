@@ -8,13 +8,10 @@ import Marginalia from "./Marginalia";
 
 interface HeroSectionProps {
     isDarkMode: boolean
+    setIsDarkMode: ( value:boolean ) => void
 }
 
-interface HeroSectionProps {
-    isDarkMode: boolean
-}
-
-export default function HeroSection({ isDarkMode }: HeroSectionProps) {
+export default function HeroSection({ isDarkMode,setIsDarkMode }: HeroSectionProps) {
 
     return (
 
@@ -108,7 +105,7 @@ export default function HeroSection({ isDarkMode }: HeroSectionProps) {
                 </div>
             </div>
 
-            <Marginalia isDarkMode={isDarkMode} />
+            <Marginalia isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
         </section>
     )
 }

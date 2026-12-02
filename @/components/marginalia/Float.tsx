@@ -5,7 +5,7 @@ interface FloatProps {
     children: React.ReactNode
     distance?: number
 }
-export default function Float({ children, distance = 100 }: FloatProps) {
+export default function Float({ children, distance = 50 }: FloatProps) {
 
     const ref = useRef<HTMLDivElement>(null);
     const { scrollYProgress } = useScroll({
