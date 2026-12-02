@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { motion } from "motion/react";
-import { Typewriter } from "react-simple-typewriter";
+// import { Typewriter } from "react-simple-typewriter";
 
 
 import Icon from "../../components/ui/Icon"
@@ -59,7 +59,7 @@ export default function HeroSection({ isDarkMode }: HeroSectionProps) {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{
-                            duration: 2,
+                            duration: 10,
                             ease: [0.22, 1, 0.36, 1],
                         }}
                         className="flex gap-12 items-center"
