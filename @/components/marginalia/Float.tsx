@@ -1,0 +1,27 @@
+import { useRef } from "react"
+import { motion,useScroll,useTransform } from "motion/react"
+
+interface FloatProps {
+    children: React.ReactNode
+    distance?: number
+}
+export default function Float({ children, distance = 100 }: FloatProps) {
+
+    const ref = useRef<HTMLDivElement>(null);
+    const { scrollYProgress } = useScroll({
+        target: ref,
+        offset: [ "start end", "end start"]
+    });
+
+    const y = useTransform(scrollYProgress, [0,1], [distance, -distance]);
+
+    return (
+
+        <motion.div
+            ref={ref}
+            style={{ y}}
+        >
+            {children}
+        </motion.div>
+    )
+}

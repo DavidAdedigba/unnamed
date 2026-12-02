@@ -1,4 +1,7 @@
 import { motion,useScroll } from "motion/react"
+import Float from "../marginalia/Float"
+
+import RetroTV from "../marginalia/Retrotv"
 
 import { machinery } from "../../lib/data"
 import DotGrid from "../DotGrid"
@@ -16,7 +19,6 @@ export default function Marginalia({ isDarkMode }: MarginaliaProps) {
             transition={{ duration:1.5, delay:1 }}
             className="w-full min-h-screen overflow-hidden"
         >
-
             <div style={{ width: '100%', height: '600px', position: 'relative' }}>
 
                 {/* BG */}
@@ -45,10 +47,17 @@ export default function Marginalia({ isDarkMode }: MarginaliaProps) {
                 />
                 <div className="w-full absolute top-4 z-20">
                     <h2 className="">Marginalia</h2>
+
+                    <div className="w-full relative">
+                        {/* <RetroTV src="" className="w-100 absolute bottom-0 left-[25%] z-20" loop /> */}
+                        <Float>
+                            <RetroTV src="" className="w-100 absolute bottom-0 left-[25%] z-20" loop />
+                        </Float>
+                    </div>
                 </div>
             </div>
 
-            <ul className="bg-[#ffffff] border border-[#f5f5f5] relative w-max flex gap-12 items-center py-4 animate-marquee">
+            <ul className="bg-[#ffffff] border border-[#f5f5f5] w-max flex gap-12 items-center py-4 animate-marquee">
                 {[...machinery,...machinery].map((tool,index) => (
                     <li key={index} className="flex items-center gap-2 shrink-0">
                         <img src={tool.img} alt={`${tool.tool}'s icon`} className="size-4" />
