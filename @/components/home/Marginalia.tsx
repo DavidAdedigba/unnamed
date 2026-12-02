@@ -51,7 +51,7 @@ export default function Marginalia({ isDarkMode }: MarginaliaProps) {
                     <div className="w-full relative">
                         {/* <RetroTV src="" className="w-100 absolute bottom-0 left-[25%] z-20" loop /> */}
                         <Float>
-                            <RetroTV src="" className="w-100 absolute bottom-0 left-[25%] z-20" loop />
+                            <RetroTV src="" className="w-6/11 lg:w-100 absolute bottom-0 lg:left-[25%] z-20" loop />
                         </Float>
                     </div>
                 </div>
