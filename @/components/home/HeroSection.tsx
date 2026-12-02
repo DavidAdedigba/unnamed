@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { motion } from "motion/react";
-// import { Typewriter } from "react-simple-typewriter";
+import { Typewriter } from "react-simple-typewriter";
 
 
 import Icon from "../../components/ui/Icon"
@@ -25,11 +25,32 @@ export default function HeroSection({ isDarkMode }: HeroSectionProps) {
                 <header className="w-full flex justify-between items-end">
 
                     <div className="flex flex-col gap-1">
-                        <h3 className="text-(--text-h)">Óluwadémiladé</h3>
-                        <h3 className="text-(--accent-text) text-[20px]">Frontend Engineer</h3>
+                        <h3 className="text-(--text-h)">
+                            <Typewriter 
+                                words={["Óluwadémiladé"]}
+                                loop={1}
+                                typeSpeed={60}
+                                cursor
+                                cursorStyle="."
+                                cursorBlinking={false}
+                            />
+                        </h3>
+                        <h3 className="text-(--accent-text) text-[20px]">
+                            <Typewriter 
+                                words={["Frontend Engineer"]}
+                                loop={1}
+                                typeSpeed={50}
+                            />
+                        </h3>
                     </div>
 
-                    <span className="text-[15px]">Lagos, Nigeria.</span>
+                    <span className="text-[15px]">
+                        <Typewriter 
+                            words={["Lagos, Nigeria."]}
+                            loop={1}
+                            typeSpeed={50}
+                        />
+                    </span>
                 </header>
 
                 <div className="flex flex-col gap-12 px-1">
@@ -38,6 +59,7 @@ export default function HeroSection({ isDarkMode }: HeroSectionProps) {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{
                             duration: 1,
+                            delay: 0.8,
                             ease: [0.22, 1, 0.36, 1],
                         }}
                     >
@@ -48,6 +70,7 @@ export default function HeroSection({ isDarkMode }: HeroSectionProps) {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{
                             duration: 1,
+                            delay:0.9,
                             ease: [0.22, 1, 0.36, 1],
                         }}
                     >
@@ -59,7 +82,8 @@ export default function HeroSection({ isDarkMode }: HeroSectionProps) {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{
-                            duration: 10,
+                            duration: 1.5,
+                            delay: 1,
                             ease: [0.22, 1, 0.36, 1],
                         }}
                         className="flex gap-12 items-center"
