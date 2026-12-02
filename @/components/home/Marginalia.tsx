@@ -2,11 +2,11 @@ import { motion } from "motion/react"
 import { useEffect } from "react"
 
 import FunctionAction from "../marginalia/FunctionAction"
-import RetroTV from "../marginalia/Retrotv"
+// import GoLink from "../marginalia/GoLink"
+// import RetroTV from "../marginalia/Retrotv"
 
 import { machinery } from "../../lib/data"
 import DotGrid from "../DotGrid"
-import Float from "../marginalia/Float"
 
 interface MarginaliaProps {
     isDarkMode: boolean
@@ -26,10 +26,10 @@ export default function Marginalia({ isDarkMode,setIsDarkMode }: MarginaliaProps
             initial={{ opacity:0 }}
             animate={{ opacity:1 }}
             transition={{ duration:1.5, delay:1 }}
-            className="w-full min-h-screen overflow-hidden"
+            className="w-full min-h-screen flex flex-col overflow-hidden"
         >
             <div 
-                className="relative w-full h-[83svh] px-0!"
+                className="relative w-full h-[83svh] overflow-hidden"
             >
 
                 {/* BG */}
@@ -60,12 +60,13 @@ export default function Marginalia({ isDarkMode,setIsDarkMode }: MarginaliaProps
                 {/* CONTENT LAYER */}
                 <div className="bg-transparent absolute inset-0 z-20 pointer-events-none px-0!">
 
-                    <h2 className="lg:absolute top-4 left-1/2 lg:-translate-x-1/2">MARGINALIA</h2>
+                    <h2 className="absolute top-4 left-1/2 -translate-x-1/2">MARGINALIA</h2>
 
+                    {/* CONTROLLER */}
                     <FunctionAction
                         onActivate={() => console.log("Game pad")}
                         label="Game pad"
-                        className="w-35 absolute top-4 lg:left-[27%] rotate-15 pointer-events-auto"
+                        className="w-25 lg:w-35 absolute top-6 md:top-10 md:left-1/12 lg:left-3/11 rotate-15 pointer-events-auto"
                     >
                         <img
                             src="/images/controller-2.png"
@@ -74,10 +75,26 @@ export default function Marginalia({ isDarkMode,setIsDarkMode }: MarginaliaProps
                         />
                     </FunctionAction>
 
+                    {/* MUSIC PLAYER */}
+
+                    {/* ITACHI */}
+                    <FunctionAction
+                        onActivate={() => console.log("Yay Itachi")}
+                        label="Fave anime character"
+                        className="w-20 md:w-35 absolute md:-bottom-230 -bottom-165"
+                    >
+                        <img
+                            src="/images/itachi.png"
+                            alt="Clan killer"
+                            className="w-full"
+                        />
+                    </FunctionAction>
+
+                    {/* CHELSEA LOGO */}
                     <FunctionAction
                         onActivate={() => console.log("Up the Chels")}
                         label="Up the F-ing Chels"
-                        className="w-[40%] lg:w-[10%] absolute top-15 -right-10 lg:right-1/12 pointer-events-auto"
+                        className="w-35 lg:w-[10%] absolute top-15 -right-10 lg:right-1/12 pointer-events-auto"
                     >
                         <img
                             src="/images/chelsea.png"
@@ -86,18 +103,60 @@ export default function Marginalia({ isDarkMode,setIsDarkMode }: MarginaliaProps
                             className="w-full"
                         />
                     </FunctionAction>
+
+                    {/* ZENFIPAY */}
+                    {/* <GoLink
+                        href=""
+                        label="Zenfipay link"
+                        className="w-4"
+                    >
+                        <img
+                            src="/images/zenfipay.png"
+                            alt="Zenfipay logo"
+                            className="w-full"
+                        />
+                    </GoLink> */}
+
+                    {/* PERFUME */}
+                    <FunctionAction
+                        onActivate={() => console.log("Perfume activated")}
+                        label="Favourite smell right now"
+                        className="w-40 md:w-65 absolute right-0 lg:right-[20%] top-50 md:top-85 lg:top-50"
+                    >
+                        <img
+                            src="/images/outlands.png"
+                            alt="Perfume bottle image"
+                            className="w-full"
+                        />
+                    </FunctionAction>
+
+                    {/* BATMAN */}
+                    <FunctionAction
+                        onActivate={() => setIsDarkMode((prev) => !prev)}
+                        label="World's greatest detective"
+                        pressed={isDarkMode}
+                        className="w-35 md:w-50 absolute right-0 -bottom-170 md:-bottom-227 pointer-events-auto"
+                    >
+                        <img
+                            src="/images/batman.png"
+                            alt="Batman image that switches to dark mode"
+                            className="w-full"
+                        />
+                    </FunctionAction>
                 </div>
                 
             </div>
 
-            <ul className="bg-[#ffffff] border border-[#f5f5f5] w-max flex gap-12 items-center py-4 animate-marquee">
-                {[...machinery,...machinery].map((tool,index) => (
-                    <li key={index} className="flex items-center gap-2 shrink-0">
-                        <img src={tool.img} alt={`${tool.tool}'s icon`} className="size-4" />
-                        <span className="">{tool.tool}</span>
-                    </li>
-                ))}
-            </ul>
+            <div>
+                <ul className="bg-[#ffffff] border border-[#f5f5f5] w-max flex gap-12 items-center py-4 animate-marquee">
+                    {[...machinery,...machinery].map((tool,index) => (
+                        <li key={index} className="flex items-center gap-2 shrink-0">
+                            <img src={tool.img} alt={`${tool.tool}'s icon`} className="size-4" />
+                            <span className="">{tool.tool}</span>
+                        </li>
+                    ))}
+                </ul>
+            </div>
 
         </motion.article>
     )
