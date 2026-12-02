@@ -1,3 +1,5 @@
+import { motion,useScroll } from "motion/react"
+
 import { machinery } from "../../lib/data"
 import DotGrid from "../DotGrid"
 
@@ -8,7 +10,12 @@ interface MarginaliaProps {
 export default function Marginalia({ isDarkMode }: MarginaliaProps) {
 
     return (
-        <article className="w-full min-h-screen overflow-hidden">
+        <motion.article 
+            initial={{ opacity:0 }}
+            animate={{ opacity:1 }}
+            transition={{ duration:1.5, delay:1 }}
+            className="w-full min-h-screen overflow-hidden"
+        >
 
             <div style={{ width: '100%', height: '600px', position: 'relative' }}>
 
@@ -41,7 +48,7 @@ export default function Marginalia({ isDarkMode }: MarginaliaProps) {
                 </div>
             </div>
 
-            <ul className="bg-[#f5f5f5] relative w-max flex gap-12 items-center py-4 animate-marquee">
+            <ul className="bg-[#ffffff] border border-[#f5f5f5] relative w-max flex gap-12 items-center py-4 animate-marquee">
                 {[...machinery,...machinery].map((tool,index) => (
                     <li key={index} className="flex items-center gap-2 shrink-0">
                         <img src={tool.img} alt={`${tool.tool}'s icon`} className="size-4" />
@@ -50,6 +57,6 @@ export default function Marginalia({ isDarkMode }: MarginaliaProps) {
                 ))}
             </ul>
 
-        </article>
+        </motion.article>
     )
 }
