@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom"
 
+// import FlipBook from "../features/FlipBook"
+
 
 interface FooterProps {
     isDarkMode:boolean 
@@ -57,6 +59,7 @@ export default function Footer({ isDarkMode }: FooterProps ) {
                     </div>
 
                     <span className=""> &copy; 2026. <Link to="" title="click me!" className="text-(--text-h) italic underline">Óluwadémiladé</Link></span>
+                    {/* <FlipBook /> */}
                 </div>
 
                 
