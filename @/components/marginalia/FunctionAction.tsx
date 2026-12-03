@@ -18,7 +18,7 @@ export default function FunctionAction({
 }: ActionProps ) {
 
     return (
-        <Float distance={40}>
+        <Float distance={45}>
             <button
                 type="button"
                 onClick={onActivate}

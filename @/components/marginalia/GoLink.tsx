@@ -29,7 +29,7 @@ export default function GoLink({
 
     return (
 
-        <Float distance={65}>
+        <Float distance={90}>
             {isExternal ? (
                 <a
                     href={href}

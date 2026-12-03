@@ -2,8 +2,8 @@ import { motion } from "motion/react"
 import { useEffect } from "react"
 
 import FunctionAction from "../marginalia/FunctionAction"
-// import GoLink from "../marginalia/GoLink"
-// import RetroTV from "../marginalia/Retrotv"
+import GoLink from "../marginalia/GoLink"
+import RetroTV from "../marginalia/Retrotv"
 
 import { machinery } from "../../lib/data"
 import DotGrid from "../DotGrid"
@@ -77,17 +77,13 @@ export default function Marginalia({ isDarkMode,setIsDarkMode }: MarginaliaProps
 
                     {/* MUSIC PLAYER */}
 
-                    {/* ITACHI */}
+                    {/* TV */}
                     <FunctionAction
-                        onActivate={() => console.log("Yay Itachi")}
-                        label="Fave anime character"
-                        className="w-20 md:w-35 absolute md:-bottom-230 -bottom-165"
+                        onActivate={() => console.log("cue scene")}
+                        label="The reason I started watching anime"
+                        className="w-35 md:w-50 lg:w-100 absolute sm:-bottom-160 -bottom-165 md:-bottom-205 lg:-bottom-160 pointer-events-auto"
                     >
-                        <img
-                            src="/images/itachi.png"
-                            alt="Clan killer"
-                            className="w-full"
-                        />
+                        <RetroTV src="/videos/test.mp4" className="w-full" autoPlay/>
                     </FunctionAction>
 
                     {/* CHELSEA LOGO */}
@@ -105,17 +101,17 @@ export default function Marginalia({ isDarkMode,setIsDarkMode }: MarginaliaProps
                     </FunctionAction>
 
                     {/* ZENFIPAY */}
-                    {/* <GoLink
-                        href=""
-                        label="Zenfipay link"
-                        className="w-4"
+                    <GoLink
+                        href="https://zenfipay.com"
+                        label="Current employment"
+                        className="w-10 md:w-25 absolute top-100 left-1/6 md:left-2/6 pointer-events-auto"
                     >
                         <img
-                            src="/images/zenfipay.png"
+                            src="/images/zenfipay-2.png"
                             alt="Zenfipay logo"
                             className="w-full"
                         />
-                    </GoLink> */}
+                    </GoLink>
 
                     {/* PERFUME */}
                     <FunctionAction
@@ -135,7 +131,7 @@ export default function Marginalia({ isDarkMode,setIsDarkMode }: MarginaliaProps
                         onActivate={() => setIsDarkMode((prev) => !prev)}
                         label="World's greatest detective"
                         pressed={isDarkMode}
-                        className="w-35 md:w-50 absolute right-0 -bottom-170 md:-bottom-227 pointer-events-auto"
+                        className="w-35 md:w-50 absolute right-0 sm:-bottom-160 -bottom-170 md:-bottom-227 lg:-bottom-170 pointer-events-auto"
                     >
                         <img
                             src="/images/batman.png"
