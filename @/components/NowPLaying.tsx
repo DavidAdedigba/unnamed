@@ -62,7 +62,7 @@ export default function NowPlaying() {
         </div>
 
         <motion.div 
-          className="bg-black size-35 lg:size-65 absolute top-0 left-5 rounded-full animate-spin" 
+          className="bg-black size-25 md:size-35 lg:size-50 absolute top-0 left-5 rounded-full animate-spin" 
         />
       </div>
     </GoLink>
