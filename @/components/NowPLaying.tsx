@@ -1,7 +1,7 @@
 import { useEffect,useState } from "react";
 import { motion } from "motion/react"
 
-// import GoLink from "../components/marginalia/GoLink"
+import GoLink from "../components/marginalia/GoLink"
 
 interface NowPlayingData {
   isPlaying:boolean;
@@ -39,9 +39,9 @@ export default function NowPlaying() {
 
   return (
 
-    <div
-      // href={data.songUrl ?? ""}
-      // label="Currently playing"
+    <GoLink
+      href={data.songUrl ?? ""}
+      label="Currently playing"
       className="flex flex-col gap-2.5"
     >
 
@@ -65,6 +65,6 @@ export default function NowPlaying() {
           className="bg-black size-35 lg:size-65 absolute top-0 left-5 rounded-full animate-spin" 
         />
       </div>
-    </div>
+    </GoLink>
   )
 }

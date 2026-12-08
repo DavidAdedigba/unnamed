@@ -4,6 +4,7 @@ import { useEffect } from "react"
 import FunctionAction from "../marginalia/FunctionAction"
 import GoLink from "../marginalia/GoLink"
 import RetroTV from "../marginalia/Retrotv"
+import NowPlaying from "../NowPLaying"
 
 import { machinery } from "../../lib/data"
 import DotGrid from "../DotGrid"
