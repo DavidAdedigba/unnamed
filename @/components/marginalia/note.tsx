@@ -1,42 +1,48 @@
-// {/* <div className="w-full h-[600px] absolute top-4 z-20">
-//                     <h2 className="">Marginalia</h2>
+import { useEffect, useState } from "react";
 
-//                     <div className="w-full relative overflow-hidden">
+type NowPlayingData = {
+  isPlaying: boolean;
+  title?: string;
+  artist?: string;
+  album?: string;
+  albumImageUrl?: string;
+  songUrl?: string;
+};
 
-//                         {/* RETRO TV */}
-//                         <FunctionAction
-//                             onActivate={() => console.log("Retro tv activated")}
-//                             label="Retro tv"
-//                             className="absolute top-1 z-20"
-//                         >
-//                             <RetroTV src="" className="w-1/2 lg:w-full" />
-//                         </FunctionAction>
+export default function NowPlaying() {
+  const [data, setData] = useState<NowPlayingData | null>(null);
 
-//                         {/* CHELSEA */}
-//                         <FunctionAction
-//                             onActivate={() => console.log("Chelsea activated")}
-//                             label="Up the Chels"
-//                             className="absolute top-0 right-0"
-//                         >
-//                             <img
-//                                 src="/images/chelsea.png"
-//                                 alt="Chelsea image"
-//                                 className="w-1/6 lg:w-full"
-//                             />
-//                         </FunctionAction>
+  useEffect(() => {
+    async function load() {
+      try {
+        const res = await fetch("/api/spotify");
+        setData(await res.json());
+      } catch {
+        setData({ isPlaying: false });
+      }
+    }
 
-//                         {/* BATMAN */}
-//                         <FunctionAction
-//                             onActivate={() => setIsDarkMode((prev) => !prev)}
-//                             label="activate dark mode"
-//                             pressed={isDarkMode}
-//                             className="absolute -bottom-75 md:-bottom-20 right-0 lg:-bottom-75"
-//                         >
-//                             <img
-//                                 src="/images/batman.png"
-//                                 alt="Batman image that switches to dark mode"
-//                                 className="w-25 md:w-50"
-//                             />
-//                         </FunctionAction>
-//                     </div>
-//                 </div> */}
+    load();
+    const id = setInterval(load, 30000);
+    return () => clearInterval(id);
+  }, []);
+
+  if (!data || !data.isPlaying) {
+    return <p>Not playing anything right now</p>;
+  }
+
+  return (
+    <a
+      href={data.songUrl}
+      target="_blank"
+      rel="noreferrer"
+      style={{ display: "flex", alignItems: "center", gap: 12, textDecoration: "none", color: "inherit" }}
+    >
+      <img src={data.albumImageUrl} alt={data.album} width={64} height={64} />
+      <div>
+        <p style={{ margin: 0, fontWeight: 600 }}>{data.title}</p>
+        <p style={{ margin: 0, opacity: 0.7 }}>{data.artist}</p>
+      </div>
+    </a>
+  );
+}

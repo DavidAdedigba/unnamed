@@ -1,48 +1,69 @@
-import { useEffect, useState } from "react";
+import { useEffect,useState } from "react";
+import { motion } from "motion/react"
 
-type NowPlayingData = {
-  isPlaying: boolean;
-  title?: string;
-  artist?: string;
-  album?: string;
-  albumImageUrl?: string;
-  songUrl?: string;
-};
+// import GoLink from "../components/marginalia/GoLink"
+
+interface NowPlayingData {
+  isPlaying:boolean;
+  title?:string;
+  artists?:string;
+  album?:string;
+  albumImageUrl?:string;
+  songUrl?:string;
+}
 
 export default function NowPlaying() {
-  const [data, setData] = useState<NowPlayingData | null>(null);
+
+  const [ data,setData ] = useState<NowPlayingData | null>(null);
 
   useEffect(() => {
     async function load() {
       try {
-        const res = await fetch("/api/spotify");
-        setData(await res.json());
+        const res = await fetch("/api/spotify")
+        setData(await res.json())
       } catch {
-        setData({ isPlaying: false });
+        setData({ isPlaying:false })
       }
     }
 
     load();
-    const id = setInterval(load, 30000);
-    return () => clearInterval(id);
-  }, []);
+    const id = setInterval(load,10000)
+    return () => clearInterval(id)
+  }, [])
 
-  if (!data || !data.isPlaying) {
-    return <p>Not playing anything right now</p>;
+  if(!data || !data.isPlaying) {
+    return (
+      <></>
+    )
   }
 
   return (
-    <a
-      href={data.songUrl}
-      target="_blank"
-      rel="noreferrer"
-      style={{ display: "flex", alignItems: "center", gap: 12, textDecoration: "none", color: "inherit" }}
+
+    <div
+      // href={data.songUrl ?? ""}
+      // label="Currently playing"
+      className="flex flex-col gap-2.5"
     >
-      <img src={data.albumImageUrl} alt={data.album} width={64} height={64} />
-      <div>
-        <p style={{ margin: 0, fontWeight: 600 }}>{data.title}</p>
-        <p style={{ margin: 0, opacity: 0.7 }}>{data.artist}</p>
+
+      <motion.div
+      >
+        <div className="size-10 rounded-full bg-black" />
+        <div className="">
+            <h4 className=" text-(--text-h)">{data.title}</h4>
+            <span className="">{data.artists}</span>
+        </div>
+      </motion.div>
+
+      <div className="relative">
+
+        <div className="size-35 lg:size-65 relative z-10 rounded-[3px]">
+          <img src={data.albumImageUrl} alt={data.album} className=" size-full" />
+        </div>
+
+        <motion.div 
+          className="bg-black size-35 lg:size-65 absolute top-0 rounded-full animate-spin" 
+        />
       </div>
-    </a>
-  );
+    </div>
+  )
 }
