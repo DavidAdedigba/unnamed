@@ -48,7 +48,9 @@ export default function NowPlaying() {
       <motion.div
         className="flex items-start gap-2.5 p-2 rounded-[3px]"
       >
-        <div className="size-10 rounded-full bg-black" />
+        <div className="size-10 rounded-full overflow-hidden animate-spin">
+          <img src={data.albumImageUrl} alt={data.album} className="size-full" />
+        </div>
         <div className="">
             <h4 className=" text-(--text-h)">{data.title}</h4>
             <p>{data.artists}</p>
