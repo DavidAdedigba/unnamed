@@ -46,6 +46,7 @@ export default function NowPlaying() {
     >
 
       <motion.div
+        className="flex items-start gap-2.5 p-2 rounded-[3px]"
       >
         <div className="size-10 rounded-full bg-black" />
         <div className="">
@@ -61,7 +62,7 @@ export default function NowPlaying() {
         </div>
 
         <motion.div 
-          className="bg-black size-35 lg:size-65 absolute top-0 rounded-full animate-spin" 
+          className="bg-black size-35 lg:size-65 absolute top-0 left-5 rounded-full animate-spin" 
         />
       </div>
     </div>
