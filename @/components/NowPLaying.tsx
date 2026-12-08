@@ -51,13 +51,13 @@ export default function NowPlaying() {
         <div className="size-10 rounded-full bg-black" />
         <div className="">
             <h4 className=" text-(--text-h)">{data.title}</h4>
-            <p className="text-(--text)">{data.artists}</p>
+            <p>{data.artists}</p>
         </div>
       </motion.div>
 
       <div className="relative">
 
-        <div className="size-35 lg:size-65 relative z-10 rounded-[3px] overflow-hidden">
+        <div className="size-25 md:size-35 lg:size-50 relative z-10 rounded-[3px] overflow-hidden">
           <img src={data.albumImageUrl} alt={data.album} className=" size-full" />
         </div>
 
