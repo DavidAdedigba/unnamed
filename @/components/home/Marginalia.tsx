@@ -77,7 +77,7 @@ export default function Marginalia({ isDarkMode,setIsDarkMode }: MarginaliaProps
                     </FunctionAction>
 
                     {/* MUSIC PLAYER */}
-                    <div className="absolute left-20 top-35">
+                    <div className="absolute left-50 top-15 pointer-events-auto">
                         <NowPlaying />
                     </div>
 
