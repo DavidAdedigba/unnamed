@@ -86,6 +86,28 @@ export default function Marginalia({ isDarkMode,setIsDarkMode }: MarginaliaProps
                         <RetroTV src="/videos/test.mp4" className="w-full" autoPlay/>
                     </FunctionAction>
 
+                    {/* ZENFIPAY */}
+                    <GoLink
+                        href="https://zenfipay.com"
+                        label="Current employment"
+                        className="w-10 md:w-25 absolute top-100 left-1/6 md:left-2/6 pointer-events-auto"
+                    >
+                        <img
+                            src="/images/zenfipay-2.png"
+                            alt="Zenfipay logo"
+                            className="w-full"
+                        />
+                    </GoLink>
+
+                    {/* ME */}
+                    <FunctionAction
+                        onActivate={() => console.log("This is dave")}
+                        label="Different shades of Demi"
+                        className="absolute left-1/2 -translate-x-1/2"
+                    >
+                        Okay
+                    </FunctionAction>
+
                     {/* CHELSEA LOGO */}
                     <FunctionAction
                         onActivate={() => console.log("Up the Chels")}
@@ -100,31 +122,18 @@ export default function Marginalia({ isDarkMode,setIsDarkMode }: MarginaliaProps
                         />
                     </FunctionAction>
 
-                    {/* ZENFIPAY */}
-                    <GoLink
-                        href="https://zenfipay.com"
-                        label="Current employment"
-                        className="w-10 md:w-25 absolute top-100 left-1/6 md:left-2/6 pointer-events-auto"
-                    >
-                        <img
-                            src="/images/zenfipay-2.png"
-                            alt="Zenfipay logo"
-                            className="w-full"
-                        />
-                    </GoLink>
-
                     {/* PERFUME */}
-                    <FunctionAction
-                        onActivate={() => console.log("Perfume activated")}
-                        label="Favourite smell right now"
-                        className="w-40 md:w-65 absolute right-0 lg:right-[20%] top-50 md:top-85 lg:top-50"
+                    <GoLink
+                        href="https://amouage.com/en-africa/products/new-outlands"
+                        label="Favourite perfume at the moment."
+                        className="w-40 md:w-65 absolute right-0 lg:right-[20%] top-50 md:top-85 lg:top-50 pointer-events-auto"
                     >
                         <img
                             src="/images/outlands.png"
                             alt="Perfume bottle image"
                             className="w-full"
                         />
-                    </FunctionAction>
+                    </GoLink>
 
                     {/* BATMAN */}
                     <FunctionAction
