@@ -2,6 +2,7 @@ import { useState } from "react";
 
 import HeroSection from "../../@/components/home/HeroSection"
 import ProjectSection from "../../@/components/home/Projects"
+import NowPlaying from "../../@/components/NowPLaying"
 
 export default function Home() {
 
@@ -13,6 +14,7 @@ export default function Home() {
 
         <>
             <HeroSection />
+            <NowPlaying />
             <ProjectSection isDarkMode={isDarkMode} />
         </>
     )
