@@ -54,7 +54,7 @@ export default function NowPlaying() {
           <img src={data.albumImageUrl} alt={data.album} className="size-full" />
         </div>
         <div className="w-5/6 overflow-clip">
-            <h4 className=" text-(--text-h) animate-marquee">{data.title}</h4>
+            <h4 className=" text-(--text-h) marquee-music">{data.title}</h4>
             <span className="">{data.artist}</span>
         </div>
       </motion.div>
