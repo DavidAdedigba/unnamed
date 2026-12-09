@@ -42,10 +42,10 @@ export default function NowPlaying() {
     <GoLink
       href={data.songUrl ?? ""}
       label="Currently playing"
-      className="flex flex-col gap-2.5"
+      className="flex flex-col gap-1"
     >
 
-      <motion.div
+      {/* <motion.div
         className="bg-(--accent-bg) w-25 md:w-35 lg:w-50 flex items-start gap-2.5 py-2 px-1 rounded-[3px]"
       >
         <div className="size-10 rounded-full overflow-hidden">
@@ -55,7 +55,12 @@ export default function NowPlaying() {
             <h4 className=" text-(--text-h)">{data.title}</h4>
             <p className="text-(--text)">{data.artists}</p>
         </div>
-      </motion.div>
+      </motion.div> */}
+
+      <div className="w-25 md:w-35 lg:w-50 flex gap-1">
+        <div className="size-4 bg-green-400 rounded-full" />
+        <span>{data.title}</span>
+      </div>
 
       <div className="relative">
 
