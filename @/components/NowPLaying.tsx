@@ -42,7 +42,7 @@ export default function NowPlaying() {
     <GoLink
       href={data.songUrl ?? ""}
       label="Currently playing"
-      className="flex flex-col gap-1"
+      className="flex flex-col gap-1 group relative"
     >
 
       <motion.div
@@ -68,7 +68,7 @@ export default function NowPlaying() {
         </div>
 
         <motion.div
-          className="size-25 md:size-35 lg:size-50 absolute z-20 top-0 left-5 rounded-full animate-spin shadow-lg"
+          className="size-25 md:size-35 lg:size-50 absolute top-0 left-5 rounded-full animate-spin shadow-lg transition-transform duration-300 group-hover:translate-x-5 ease-in-out"
           style={{
             background:
               "conic-gradient(from 0deg, transparent 0deg, rgba(255,255,255,0.18) 30deg, transparent 80deg, transparent 180deg, rgba(255,255,255,0.18) 210deg, transparent 260deg), repeating-radial-gradient(circle, #0a0a0a 0px, #0a0a0a 2px, #1a1a1a 3px, #0a0a0a 4px)",
