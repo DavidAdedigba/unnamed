@@ -46,7 +46,7 @@ export default function NowPlaying() {
     >
 
       <motion.div
-        className="flex items-start gap-2.5 p-2 rounded-[3px]"
+        className="bg-(--accent-bg) flex items-start gap-2.5 py-2 px-1 rounded-[3px]"
       >
         <div className="size-10 rounded-full overflow-hidden animate-spin">
           <img src={data.albumImageUrl} alt={data.album} className="size-full" />
