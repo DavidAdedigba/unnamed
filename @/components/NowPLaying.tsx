@@ -37,8 +37,6 @@ export default function NowPlaying() {
     )
   }
 
-  console.log(data?.artist)
-
   return (
 
     <GoLink
@@ -69,9 +67,22 @@ export default function NowPlaying() {
           <img src={data.albumImageUrl} alt={data.album} className=" size-full" />
         </div>
 
-        <motion.div 
-          className="bg-black size-25 md:size-35 lg:size-50 absolute top-0 left-5 rounded-full animate-spin" 
-        />
+        <motion.div
+          className="size-25 md:size-35 lg:size-50 absolute top-0 left-5 rounded-full animate-spin shadow-lg"
+          style={{
+            background:
+              "conic-gradient(from 0deg, transparent 0deg, rgba(255,255,255,0.18) 30deg, transparent 80deg, transparent 180deg, rgba(255,255,255,0.18) 210deg, transparent 260deg), repeating-radial-gradient(circle, #0a0a0a 0px, #0a0a0a 2px, #1a1a1a 3px, #0a0a0a 4px)",
+          }}
+        >
+          {/* album art label */}
+          <img
+            src={data.albumImageUrl}
+            alt=""
+            className="absolute inset-0 m-auto size-1/3 rounded-full object-cover"
+          />
+          {/* spindle hole */}
+          <span className="absolute inset-0 m-auto size-2 rounded-full bg-black ring-2 ring-neutral-700" />
+        </motion.div>
       </div>
     </GoLink>
   )
