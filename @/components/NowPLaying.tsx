@@ -47,22 +47,17 @@ export default function NowPlaying() {
       className="flex flex-col gap-1"
     >
 
-      {/* <motion.div
+      <motion.div
         className="bg-(--accent-bg) w-25 md:w-35 lg:w-50 flex items-start gap-2.5 py-2 px-1 rounded-[3px]"
       >
         <div className="size-10 rounded-full overflow-hidden">
           <img src={data.albumImageUrl} alt={data.album} className="size-full" />
         </div>
-        <div className="w-4/6">
+        <div className="w-5/6 overflow-clip">
             <h4 className=" text-(--text-h)">{data.title}</h4>
-            <p className="text-(--text)">{data.artists}</p>
+            <span className="">{data.artist}</span>
         </div>
-      </motion.div> */}
-
-      <div className="w-25 md:w-35 lg:w-50 flex gap-1">
-        {/* <div className="size-4 bg-green-400 rounded-full" /> */}
-        <span className="text-[12px]">{data.title}</span>
-      </div>
+      </motion.div>
 
       <div className="relative">
 
