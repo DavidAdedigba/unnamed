@@ -57,7 +57,9 @@ export default function NowPlaying() {
             <h4 className="@container overflow-hidden whitespace-nowrap text-(--text-h)">
               <span className="marquee-music">{data?.title}</span>
             </h4>
-            <span className="">{data.artist}</span>
+            <p className="@container overflow-hidden whitespace-nowrap">
+              <span className="marquee-music">{data.artist}</span>
+            </p>
         </div>
       </motion.div>
 
