@@ -48,7 +48,7 @@ export default function NowPlaying() {
       <motion.div
         className="bg-(--accent-bg) w-25 md:w-35 lg:w-50 flex items-start gap-2.5 py-2 px-1 rounded-[3px]"
       >
-        <div className="size-10 rounded-full overflow-hidden">
+        <div className="size-10 hidden md:block rounded-full overflow-hidden">
           <img src={data.albumImageUrl} alt={data.album} className="size-full" />
         </div>
         <div className="w-5/6 min-w-0">
