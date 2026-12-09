@@ -48,12 +48,12 @@ export default function NowPlaying() {
       <motion.div
         className="bg-(--accent-bg) flex items-start gap-2.5 py-2 px-1 rounded-[3px]"
       >
-        <div className="size-10 rounded-full overflow-hidden animate-spin">
+        <div className="size-10 rounded-full overflow-hidden">
           <img src={data.albumImageUrl} alt={data.album} className="size-full" />
         </div>
-        <div className="">
+        <div className="w-4/6">
             <h4 className=" text-(--text-h)">{data.title}</h4>
-            <p>{data.artists}</p>
+            <p className="text-(--text)">{data.artists}</p>
         </div>
       </motion.div>
 
