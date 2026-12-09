@@ -14,7 +14,7 @@ export default function Home() {
         <>
             <HeroSection />
 
-            <article className="flex flex-col gap-2.5">
+            {/* <article className="flex flex-col gap-2.5">
 
                 <div className=" bg-blue-950 w-65 flex items-start gap-2.5 p-2 rounded-[3px]">
                     <div className="size-10 rounded-full bg-black" />
@@ -31,7 +31,7 @@ export default function Home() {
                     </div>
                     <div className="bg-black size-65 left-5 absolute z top-0 rounded-full" />
                 </div>
-            </article>
+            </article> */}
             <ProjectSection isDarkMode={isDarkMode} />
         </>
     )
