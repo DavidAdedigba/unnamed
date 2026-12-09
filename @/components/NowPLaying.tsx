@@ -59,7 +59,7 @@ export default function NowPlaying() {
 
       <div className="w-25 md:w-35 lg:w-50 flex gap-1">
         <div className="size-4 bg-green-400 rounded-full" />
-        <span>{data.title}</span>
+        <span className="text-[10px]">{data.title}</span>
       </div>
 
       <div className="relative">
