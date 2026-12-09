@@ -53,8 +53,10 @@ export default function NowPlaying() {
         <div className="size-10 rounded-full overflow-hidden">
           <img src={data.albumImageUrl} alt={data.album} className="size-full" />
         </div>
-        <div className="w-5/6 overflow-clip">
-            <h4 className=" text-(--text-h) marquee-music">{data.title}</h4>
+        <div className="w-5/6 min-w-0">
+            <h4 className="@container overflow-hidden whitespace-nowrap text-(--text-h)">
+              <span className="marquee-music">{data?.title}</span>
+            </h4>
             <span className="">{data.artist}</span>
         </div>
       </motion.div>
