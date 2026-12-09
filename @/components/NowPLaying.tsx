@@ -6,7 +6,7 @@ import GoLink from "../components/marginalia/GoLink"
 interface NowPlayingData {
   isPlaying:boolean;
   title?:string;
-  artists?:string;
+  artist?:string;
   album?:string;
   albumImageUrl?:string;
   songUrl?:string;
@@ -21,7 +21,7 @@ export default function NowPlaying() {
       try {
         const res = await fetch("/api/spotify")
         setData(await res.json())
-        console.log(data?.artists)
+        console.log(data?.artist)
       } catch {
         setData({ isPlaying:false })
       }
