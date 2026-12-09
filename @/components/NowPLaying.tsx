@@ -21,6 +21,7 @@ export default function NowPlaying() {
       try {
         const res = await fetch("/api/spotify")
         setData(await res.json())
+        console.log(data?.artists)
       } catch {
         setData({ isPlaying:false })
       }
